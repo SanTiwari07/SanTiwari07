@@ -43,6 +43,10 @@
 <td><b>HackVenture 2K26</b><br><sub>National · Agritech domain</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="https://img.shields.io/badge/1st_Place-D4A017?style=for-the-badge" alt="1st place" /></td>
+<td><b>AURA '19</b><br><sub>National · IOT</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="https://img.shields.io/badge/Runner--Up-8A9BA8?style=for-the-badge" alt="Runner-up" /></td>
 <td><b>Pune Agri International Hackathon</b><br><sub>International</sub></td>
 </tr>
@@ -54,10 +58,7 @@
 <td align="center"><img src="https://img.shields.io/badge/3rd_Place-B87333?style=for-the-badge" alt="3rd place" /></td>
 <td><b>Learn AR with SPECS </a></b><br><sub>International · Snap Inc. · Nov 2026 · $500 team prize </sub></td>
 </tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/Presented-0b6fa4?style=for-the-badge" alt="Presented" /></td>
-<td><b>Agri-governance platform</b><br><sub>Presented to the Maharashtra CM, Agriculture Minister and Higher &amp; Technical Education Minister</sub></td>
-</tr>
+
 </table>
 
 <br>
