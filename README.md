@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/3rd_Place-B87333?style=for-the-badge" alt="3rd place" /></td>
-<td><b>Learn AR with SPECS</b><br><sub>Snap Inc. · Oct 2026 · AcousticMirror</sub></td>
+<td><b>Learn AR with SPECS</b><br><sub>International · Snap Inc. · $500 team prize · Oct 2026 · AcousticMirror</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/Honorable_Mention-0b6fa4?style=for-the-badge" alt="Honorable mention" /></td>
