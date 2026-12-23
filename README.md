@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080d,50:0b3d5c,100:00d2ff&height=220&section=header&text=Sanskar%20Tiwari&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Builder%20%7C%20ENTC%20%40%20PICT%20%2728%20%7C%20CGPA%209.31&descAlignY=58&descSize=17&descColor=d0eaff" width="100%" alt="Sanskar Tiwari. AI Systems Builder, ENTC at PICT, class of 2028, CGPA 9.31" />
 
-<p><b>TechFiesta '26 International Gold</b> &nbsp;·&nbsp; 5 hackathon podiums &nbsp;·&nbsp; Research paper on Zenodo &nbsp;·&nbsp; LLM intern @ MindstriX</p>
+<p><b>6x Hackathon Awardee</b> &nbsp;·&nbsp; Computer Vision &amp; Embedded AI &nbsp;·&nbsp; Research paper on Zenodo &nbsp;·&nbsp; LLM intern @ MindstriX</p>
 
 <a href="https://santiwari07.github.io/"><img src="https://img.shields.io/badge/All_Projects-santiwari07.github.io-e32636?style=for-the-badge&logo=github&logoColor=white" height="30" alt="All projects on santiwari07.github.io" /></a>
 &nbsp;
@@ -20,11 +20,11 @@
 
 <br>
 
-<p align="left">I'm a third-year Electronics and Telecommunication Engineering student at PICT, Pune, and a Software Engineer Intern at MindstriX Technologies LLP (remote, since March 2026), where I work on LLM integration, API development and AI R&amp;D.</p>
+<p align="left">I study Electronics and Telecommunication Engineering at PICT, Pune (class of 2028), and I'm a Software Engineer Intern at MindstriX Technologies LLP (remote, since March 2026), where I work on LLM integration, API development and AI R&amp;D.</p>
 
 <p align="left">I like building things that combine software, hardware and machine learning: a pothole-detection rig that fuses YOLOv8 with two ESP32s, a traffic signal that reacts to live vehicle density, an AI governance layer for agricultural insurance claims. Most of what I know I learned by building, breaking and debugging real systems.</p>
 
-<p align="left"><b>Currently building:</b> AI-native Android apps that combine the Gemini API with real-world sensor data.<br>
+<p align="left"><b>Focus:</b> AI that runs close to the hardware, on phones, microcontrollers and cameras, using real sensor data.<br>
 <b>Open to:</b> internships and collaborations. The fastest way to reach me is <a href="https://linkedin.com/in/santiwari07">LinkedIn</a>.</p>
 
 <br>
@@ -36,30 +36,31 @@
 <table>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/1st_Place-D4A017?style=for-the-badge" alt="1st place" /></td>
-<td><b>TechFiesta '26</b><br><sub>International · Agriculture domain</sub></td>
+<td><b>TechFiesta '26</b><br><sub>International · Agriculture domain · KrishiSahAI Advisory</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/1st_Place-D4A017?style=for-the-badge" alt="1st place" /></td>
-<td><b>HackVenture 2K26</b><br><sub>National · Agritech domain</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/1st_Place-D4A017?style=for-the-badge" alt="1st place" /></td>
-<td><b>AURA '19</b><br><sub>National · IOT</sub></td>
+<td><b>HackVenture 2026</b><br><sub>National · Agritech domain · GramDrishti</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/Runner--Up-8A9BA8?style=for-the-badge" alt="Runner-up" /></td>
-<td><b>Pune Agri International Hackathon</b><br><sub>International</sub></td>
+<td><b>Pune Agri Hackathon 2026</b><br><sub>Krishi Prabandh</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/Top_3-B87333?style=for-the-badge" alt="Top 3" /></td>
-<td><b>VOIS Innovation Marathon 2.0</b><br><sub>National · Vodafone Idea Foundation · 600+ teams</sub></td>
+<td><b>VOIS Innovation Marathon 2.0</b><br><sub>Vodafone Idea Foundation · 600+ teams · KrishiSaarthi</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="https://img.shields.io/badge/3rd_Place-B87333?style=for-the-badge" alt="3rd place" /></td>
-<td><b>Learn AR with SPECS </a></b><br><sub>International · Snap Inc. · Nov 2026 · $500 team prize </sub></td>
+<td><b>Learn AR with SPECS</b><br><sub>Snap Inc. · Oct 2026 · AcousticMirror</sub></td>
 </tr>
-
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/Honorable_Mention-0b6fa4?style=for-the-badge" alt="Honorable mention" /></td>
+<td><b>STEM2Connect AI Hackathon 2026</b><br><sub>Recognition, not a placement · PyroGate</sub></td>
+</tr>
 </table>
+
+<p><sub>Where it started: 1st place in the school-level Science Project competition at AURA 2019, with an automatic smart dustbin.</sub></p>
 
 <br>
 
