@@ -2,11 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080d,50:0b3d5c,100:00d2ff&height=220&section=header&text=Sanskar%20Tiwari&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Builder%20%7C%20ENTC%20%40%20PICT%20%2728%20%7C%20CGPA%209.31&descAlignY=58&descSize=17&descColor=d0eaff" width="100%" alt="Sanskar Tiwari. AI Systems Builder, ENTC at PICT, class of 2028, CGPA 9.31" />
 
-<p><b>6x Hackathon Awardee</b> &nbsp;·&nbsp; Computer Vision &amp; Embedded AI &nbsp;·&nbsp; Research paper on Zenodo &nbsp;·&nbsp; LLM intern @ MindstriX</p>
+<img src="assets/typing.svg" width="720" alt="6x Hackathon Awardee. Computer Vision &amp; Embedded AI. Research paper on Zenodo. LLM intern @ MindstriX." />
+<br><br>
 
 <a href="https://santiwari07.github.io/"><img src="https://img.shields.io/badge/All_Projects-santiwari07.github.io-e32636?style=for-the-badge&logo=github&logoColor=white" height="30" alt="All projects on santiwari07.github.io" /></a>
 &nbsp;
-<a href="https://santiwari07.qzz.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f0c29?style=for-the-badge&logo=vercel&logoColor=white" height="30" alt="Portfolio" /></a>
+<a href="https://santiwari07.qzz.io/"><img src="https://img.shields.io/badge/Portfolio-Take_a_Test_Drive-D5001C?style=for-the-badge&logo=porsche&logoColor=white&labelColor=000000" height="30" alt="Portfolio: take a test drive" /></a>
 &nbsp;
 <a href="https://linkedin.com/in/santiwari07"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" /></a>
 &nbsp;
