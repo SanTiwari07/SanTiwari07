@@ -79,7 +79,7 @@
 <h3><a href="https://github.com/SanTiwari07/Sudarshan">Sudarshan</a></h3>
 <p>Unmasks fake banking apps. It takes an Android app apart, runs it in a sandbox and gives it a 0–100 risk score that anyone can audit.</p>
 <p><sub>Python · Frida · Androguard · JADX · Gemini</sub></p>
-<p><a href="https://sudarshan-demo.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-0b6fa4?style=flat-square&logo=vercel&logoColor=white" alt="Try the live demo" /></a> <a href="https://youtu.be/YG1-zQ9x-k8"><img src="https://img.shields.io/badge/YouTube-Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch the demo on YouTube" /></a> <a href="https://github.com/SanTiwari07/Sudarshan"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white" alt="View the code" /></a></p>
+<p><a href="https://sudarshan-demo.vercel.app"><img src="https://img.shields.io/badge/Live-Demo-0b6fa4?style=flat-square&logo=vercel&logoColor=white" alt="Try the live demo" /></a> <a href="https://youtu.be/5nHSm72FVyI?si=51sAX61OkjkkL6uC"><img src="https://img.shields.io/badge/YouTube-Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch the demo on YouTube" /></a> <a href="https://github.com/SanTiwari07/Sudarshan"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white" alt="View the code" /></a></p>
 </td>
 </tr>
 <tr>
