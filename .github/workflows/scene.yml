@@ -1,0 +1,47 @@
+name: Match the README scene to the time and weather
+
+# Clips live on the "scenes" branch. This puts the right pair on the "live" branch,
+# which the README points at. Nothing is pushed when the scene has not changed.
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # every half hour; GitHub may run it late
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: "Force one scene for a test, e.g. night-rain (the next run sets it back)"
+        required: false
+  push:
+    branches: [main]
+    paths: ["scene/**", ".github/workflows/scene.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-scene
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RAW: https://raw.githubusercontent.com/${{ github.repository }}
+      FORCED: ${{ inputs.scene }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Choose the scene and publish it if it changed
+        run: |
+          set -euo pipefail
+          scene="${FORCED:-$(python3 scene/pick.py)}"
+          [[ "$scene" =~ ^[a-z-]+$ ]] || { echo "bad scene name"; exit 1; }
+          git fetch -q --depth 1 origin live 2>/dev/null && showing="$(git show FETCH_HEAD:scene.txt)" || showing="nothing"
+          echo "showing: $showing, wanted: $scene"
+          [ "$scene" = "$showing" ] && exit 0
+          mkdir live && cd live
+          curl -fsSL --retry 3 -o hero-wide.webp "$RAW/scenes/$scene-wide.webp"
+          curl -fsSL --retry 3 -o hero-phone.webp "$RAW/scenes/$scene-phone.webp"
+          echo "$scene" > scene.txt
+          git init -q -b live && git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Scene: $scene"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
